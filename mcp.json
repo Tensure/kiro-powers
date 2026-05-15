@@ -1,0 +1,17 @@
+{
+    "mcpServers": {
+        "ADO": {
+            "command": "npx",
+            "args": [
+                "-y",
+                "@azure-devops/mcp",
+                "kellybenefits"
+            ],
+            "disabled": false,
+            "autoApprove": [
+                "wit_get_work_item"
+            ],
+            "disabledTools": []
+        }
+    }
+}
